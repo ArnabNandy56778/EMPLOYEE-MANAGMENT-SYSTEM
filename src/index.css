@@ -1,0 +1,18 @@
+@import "tailwindcss";
+*{
+  color: white;
+}
+body{
+  background-color:#111;
+  
+}
+input,textarea,select{
+  background-color: white;
+  color: black;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#tasklist::-webkit-scrollbar{
+    background-color: transparent;
+    height: 5px;
+}
